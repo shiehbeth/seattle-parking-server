@@ -1,0 +1,72 @@
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*$py.class
+
+############################
+# Virtual environments
+############################
+venv/
+env/
+.venv/
+ENV/
+
+############################
+# Flask / Gunicorn
+############################
+instance/
+*.log
+gunicorn.pid
+
+############################
+# Environment variables
+############################
+.env
+.env.*
+!.env.example
+
+############################
+# Jupyter / Notebooks
+############################
+.ipynb_checkpoints/
+
+############################
+# OS / Editor junk
+############################
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+############################
+# ML artifacts (choose carefully)
+############################
+# If models are large or re-trainable, ignore them:
+# *.pt
+# *.pkl
+
+# If you WANT to commit trained models, comment these out
+# parking_model.pt
+# parking_preprocess.pkl
+
+############################
+# Data files (usually large / private)
+############################
+data/
+*.csv
+*.parquet
+
+############################
+# Build / cache
+############################
+build/
+dist/
+*.egg-info/
+
+############################
+# PyTorch / CUDA cache
+############################
+torch_cache/
+.cuda/

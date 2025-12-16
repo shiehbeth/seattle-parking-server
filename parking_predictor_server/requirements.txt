@@ -1,0 +1,14 @@
+# Flask for backend
+flask
+flask-cors
+gunicorn
+
+# ML / Data
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+seaborn
+statsmodels
+torch
